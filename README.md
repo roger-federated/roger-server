@@ -230,3 +230,7 @@ fed.example.org {
 }
 ```
 `--restart unless-stopped` plus the data volume keeps the cumulative global across reboots.
+
+## License
+
+[Apache-2.0](LICENSE)
